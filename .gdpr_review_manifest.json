@@ -1,0 +1,19 @@
+{
+  "base_commit": "8a3e24ffa75695d08b8bbd717d9bc0520466194d",
+  "base_commit_sha": "1ab345e5dc477b06576ab9d4084ca777483d50fb",
+  "branch": "code-review/1ab345e5-b0d38d757058",
+  "buggy_files": [
+    "lib/chat_api_web/controllers/customer_controller.ex"
+  ],
+  "case_id": "b0d38d757058",
+  "code_base_b": "papercups-io/papercups",
+  "schema_version": 2,
+  "target_files": [
+    "lib/chat_api_web/controllers/customer_controller.ex",
+    "assets/src/components/reporting/MessagesPerDayChart.tsx",
+    "config/dev.exs",
+    "lib/chat_api/emails/helpers.ex",
+    "lib/chat_api/slack_conversation_threads/slack_conversation_thread.ex",
+    "test/chat_api/reporting_test.exs"
+  ]
+}
